@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-30T12:16:51Z" name="Default suite" finished-at="2026-03-30T12:17:45Z" duration-ms="54014">
+    <groups>
+    </groups>
+    <test started-at="2026-03-30T12:16:51Z" name="Default test" finished-at="2026-03-30T12:17:45Z" duration-ms="54014">
+      <class name="com.orthofx.smilestream.tests.Doctor.ProductSelectionTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.orthofx.smilestream.tests.Doctor.ProductSelectionTest@34129c78]" started-at="2026-03-30T12:16:51Z" name="setup" finished-at="2026-03-30T12:16:59Z" duration-ms="7985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setUpobject()[pri:0, instance:com.orthofx.smilestream.tests.Doctor.ProductSelectionTest@34129c78]" started-at="2026-03-30T12:16:59Z" name="setUpobject" finished-at="2026-03-30T12:16:59Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpobject -->
+        <test-method signature="brightProductSucessFull()[pri:0, instance:com.orthofx.smilestream.tests.Doctor.ProductSelectionTest@34129c78]" started-at="2026-03-30T12:16:59Z" name="brightProductSucessFull" finished-at="2026-03-30T12:17:45Z" duration-ms="45777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- brightProductSucessFull -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orthofx.smilestream.tests.Doctor.ProductSelectionTest@34129c78]" started-at="2026-03-30T12:17:45Z" name="tearDown" finished-at="2026-03-30T12:17:45Z" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.orthofx.smilestream.tests.Doctor.ProductSelectionTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
